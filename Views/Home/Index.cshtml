@@ -1,0 +1,13 @@
+﻿@model HomeModel
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    @foreach(var qr in Model.QrCodes)
+    {
+        <hr />
+        <h2>@qr.Key</h2>
+        <img width="300" src="@qr.Value" alt="QR Code" />
+    }
+</div>
